@@ -117,10 +117,6 @@ The servo will self align to the resting position and install the cam like in th
 
 ![Alt text](/Pictures/TrayMechanism.jpg?raw=true "Title")
 
-Arm V2:
-
-![Alt text](/Pictures/ArmV2.png?raw=true "Title")
-
 ### Note #4:
 There's a notch and a line printed in the rotating tray (A15), so you can align 
 the P-Touch label from the start of the label all around the ring (starting with E, ending with 30).
